@@ -1,0 +1,4 @@
+google-sheets-creds.json
+__pycache__/
+.venv/
+.idea/
